@@ -46,7 +46,7 @@
     "@types/ws": "0.0.42",
     "@types/yargs": "~6.6.0",
     "@types/node-fetch": "2.6.1",
-    "bcrypt": "5.0.1",
+    "bcrypt": "6.0.0",
     "node-fetch": "2.6.7",
     "compressible": "2.0.18",
     "compression": "1.7.4",
